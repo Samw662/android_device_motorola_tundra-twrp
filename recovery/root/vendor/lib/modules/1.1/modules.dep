@@ -1,0 +1,54 @@
+/vendor/lib/modules/1.1/touchscreen_mmi.ko: /vendor/lib/modules/1.1/sensors_class.ko /vendor/lib/modules/1.1/mmi_relay.ko
+/vendor/lib/modules/1.1/q6_notifier_dlkm.ko: /vendor/lib/modules/1.1/q6_pdr_dlkm.ko /vendor/lib/modules/1.1/service-notifier.ko /vendor/lib/modules/1.1/subsystem_restart.ko /vendor/lib/modules/1.1/service-locator.ko /vendor/lib/modules/1.1/qmi_helpers.ko
+/vendor/lib/modules/1.1/mmi_info.ko: /vendor/lib/modules/1.1/smem.ko /vendor/lib/modules/1.1/mmi_annotate.ko
+/vendor/lib/modules/1.1/leds-qpnp-vibrator-ldo.ko:
+/vendor/lib/modules/1.1/mmi_relay.ko:
+/vendor/lib/modules/1.1/usb_bam.ko: /vendor/lib/modules/1.1/sps_drv.ko
+/vendor/lib/modules/1.1/dwc3-qcom.ko:
+/vendor/lib/modules/1.1/dwc3.ko:
+/vendor/lib/modules/1.1/subsystem_restart.ko: /vendor/lib/modules/1.1/qmi_helpers.ko
+/vendor/lib/modules/1.1/qseecom-mod.ko: /vendor/lib/modules/1.1/msm_ion_heaps.ko /vendor/lib/modules/1.1/hh_rm_drv.ko /vendor/lib/modules/1.1/hh_dbl.ko /vendor/lib/modules/1.1/hh_msgq.ko /vendor/lib/modules/1.1/msm_dma_iommu_mapping.ko
+/vendor/lib/modules/1.1/msm_ion_heaps.ko: /vendor/lib/modules/1.1/hh_rm_drv.ko /vendor/lib/modules/1.1/hh_dbl.ko /vendor/lib/modules/1.1/hh_msgq.ko /vendor/lib/modules/1.1/msm_dma_iommu_mapping.ko
+/vendor/lib/modules/1.1/spi-msm-geni.ko: /vendor/lib/modules/1.1/msm-geni-se.ko
+/vendor/lib/modules/1.1/utags.ko:
+/vendor/lib/modules/1.1/altmode-glink.ko: /vendor/lib/modules/1.1/pmic_glink.ko /vendor/lib/modules/1.1/service-notifier.ko /vendor/lib/modules/1.1/subsystem_restart.ko /vendor/lib/modules/1.1/service-locator.ko /vendor/lib/modules/1.1/qmi_helpers.ko
+/vendor/lib/modules/1.1/service-locator.ko: /vendor/lib/modules/1.1/qmi_helpers.ko
+/vendor/lib/modules/1.1/phy-msm-ssusb-qmp.ko:
+/vendor/lib/modules/1.1/qti_battery_charger_main.ko: /vendor/lib/modules/1.1/pmic_glink.ko /vendor/lib/modules/1.1/service-notifier.ko /vendor/lib/modules/1.1/subsystem_restart.ko /vendor/lib/modules/1.1/service-locator.ko /vendor/lib/modules/1.1/qmi_helpers.ko
+/vendor/lib/modules/1.1/hh_msgq.ko:
+/vendor/lib/modules/1.1/msm_kgsl.ko: /vendor/lib/modules/1.1/qcom_llcc.ko /vendor/lib/modules/1.1/subsystem_restart.ko /vendor/lib/modules/1.1/qmi_helpers.ko
+/vendor/lib/modules/1.1/hdcp_qseecom.ko: /vendor/lib/modules/1.1/qseecom-mod.ko /vendor/lib/modules/1.1/msm_ion_heaps.ko /vendor/lib/modules/1.1/hh_rm_drv.ko /vendor/lib/modules/1.1/hh_dbl.ko /vendor/lib/modules/1.1/hh_msgq.ko /vendor/lib/modules/1.1/msm_dma_iommu_mapping.ko
+/vendor/lib/modules/1.1/hh_rm_drv.ko: /vendor/lib/modules/1.1/hh_dbl.ko /vendor/lib/modules/1.1/hh_msgq.ko
+/vendor/lib/modules/1.1/qmi_helpers.ko:
+/vendor/lib/modules/1.1/msm_dma_iommu_mapping.ko:
+/vendor/lib/modules/1.1/service-notifier.ko: /vendor/lib/modules/1.1/subsystem_restart.ko /vendor/lib/modules/1.1/service-locator.ko /vendor/lib/modules/1.1/qmi_helpers.ko
+/vendor/lib/modules/1.1/sensors_class.ko:
+/vendor/lib/modules/1.1/q6_pdr_dlkm.ko: /vendor/lib/modules/1.1/service-notifier.ko /vendor/lib/modules/1.1/subsystem_restart.ko /vendor/lib/modules/1.1/service-locator.ko /vendor/lib/modules/1.1/qmi_helpers.ko
+/vendor/lib/modules/1.1/usb_f_ccid.ko:
+/vendor/lib/modules/1.1/mmi_annotate.ko:
+/vendor/lib/modules/1.1/ssusb-redriver-ps5169.ko: /vendor/lib/modules/1.1/ucsi_glink.ko /vendor/lib/modules/1.1/typec_ucsi.ko /vendor/lib/modules/1.1/pmic_glink.ko /vendor/lib/modules/1.1/service-notifier.ko /vendor/lib/modules/1.1/subsystem_restart.ko /vendor/lib/modules/1.1/service-locator.ko /vendor/lib/modules/1.1/qmi_helpers.ko
+/vendor/lib/modules/1.1/ucsi_glink.ko: /vendor/lib/modules/1.1/typec_ucsi.ko /vendor/lib/modules/1.1/pmic_glink.ko /vendor/lib/modules/1.1/service-notifier.ko /vendor/lib/modules/1.1/subsystem_restart.ko /vendor/lib/modules/1.1/service-locator.ko /vendor/lib/modules/1.1/qmi_helpers.ko
+/vendor/lib/modules/1.1/mmi_sys_temp.ko:
+/vendor/lib/modules/1.1/moto_f_usbnet.ko:
+/vendor/lib/modules/1.1/goodix_brl_mmi.ko: /vendor/lib/modules/1.1/touchscreen_mmi.ko /vendor/lib/modules/1.1/sensors_class.ko /vendor/lib/modules/1.1/mmi_relay.ko /vendor/lib/modules/1.1/mmi_info.ko /vendor/lib/modules/1.1/smem.ko /vendor/lib/modules/1.1/mmi_annotate.ko
+/vendor/lib/modules/1.1/smem.ko:
+/vendor/lib/modules/1.1/apr_dlkm.ko: /vendor/lib/modules/1.1/q6_notifier_dlkm.ko /vendor/lib/modules/1.1/q6_pdr_dlkm.ko /vendor/lib/modules/1.1/snd_event_dlkm.ko /vendor/lib/modules/1.1/service-notifier.ko /vendor/lib/modules/1.1/subsystem_restart.ko /vendor/lib/modules/1.1/service-locator.ko /vendor/lib/modules/1.1/qmi_helpers.ko
+/vendor/lib/modules/1.1/xhci-hcd.ko:
+/vendor/lib/modules/1.1/snd_event_dlkm.ko:
+/vendor/lib/modules/1.1/typec_ucsi.ko:
+/vendor/lib/modules/1.1/qpnp_adaptive_charge.ko: /vendor/lib/modules/1.1/mmi_charger.ko /vendor/lib/modules/1.1/mmi_info.ko /vendor/lib/modules/1.1/smem.ko /vendor/lib/modules/1.1/mmi_annotate.ko
+/vendor/lib/modules/1.1/dwc3-of-simple.ko:
+/vendor/lib/modules/1.1/leds_aw99703.ko:
+/vendor/lib/modules/1.1/dispcc-lahaina.ko:
+/vendor/lib/modules/1.1/dwc3-msm.ko: /vendor/lib/modules/1.1/ssusb-redriver-ps5169.ko /vendor/lib/modules/1.1/ucsi_glink.ko /vendor/lib/modules/1.1/typec_ucsi.ko /vendor/lib/modules/1.1/dwc3.ko /vendor/lib/modules/1.1/qcom_llcc.ko /vendor/lib/modules/1.1/pmic_glink.ko /vendor/lib/modules/1.1/service-notifier.ko /vendor/lib/modules/1.1/subsystem_restart.ko /vendor/lib/modules/1.1/service-locator.ko /vendor/lib/modules/1.1/qmi_helpers.ko
+/vendor/lib/modules/1.1/msm_drm.ko: /vendor/lib/modules/1.1/spmi-pmic-arb.ko /vendor/lib/modules/1.1/hdcp_qseecom.ko /vendor/lib/modules/1.1/qseecom-mod.ko /vendor/lib/modules/1.1/msm_ion_heaps.ko /vendor/lib/modules/1.1/hh_rm_drv.ko /vendor/lib/modules/1.1/hh_dbl.ko /vendor/lib/modules/1.1/hh_msgq.ko /vendor/lib/modules/1.1/msm_dma_iommu_mapping.ko /vendor/lib/modules/1.1/dwc3-msm.ko /vendor/lib/modules/1.1/ssusb-redriver-ps5169.ko /vendor/lib/modules/1.1/ucsi_glink.ko /vendor/lib/modules/1.1/typec_ucsi.ko /vendor/lib/modules/1.1/dwc3.ko /vendor/lib/modules/1.1/altmode-glink.ko /vendor/lib/modules/1.1/qcom_llcc.ko /vendor/lib/modules/1.1/pmic_glink.ko /vendor/lib/modules/1.1/service-notifier.ko /vendor/lib/modules/1.1/subsystem_restart.ko /vendor/lib/modules/1.1/service-locator.ko /vendor/lib/modules/1.1/qmi_helpers.ko
+/vendor/lib/modules/1.1/qcom_llcc.ko:
+/vendor/lib/modules/1.1/usb_f_qdss.ko: /vendor/lib/modules/1.1/usb_bam.ko /vendor/lib/modules/1.1/sps_drv.ko /vendor/lib/modules/1.1/dwc3-msm.ko /vendor/lib/modules/1.1/ssusb-redriver-ps5169.ko /vendor/lib/modules/1.1/ucsi_glink.ko /vendor/lib/modules/1.1/typec_ucsi.ko /vendor/lib/modules/1.1/dwc3.ko /vendor/lib/modules/1.1/qcom_llcc.ko /vendor/lib/modules/1.1/pmic_glink.ko /vendor/lib/modules/1.1/service-notifier.ko /vendor/lib/modules/1.1/subsystem_restart.ko /vendor/lib/modules/1.1/service-locator.ko /vendor/lib/modules/1.1/qmi_helpers.ko
+/vendor/lib/modules/1.1/adsp_loader_dlkm.ko: /vendor/lib/modules/1.1/apr_dlkm.ko /vendor/lib/modules/1.1/q6_notifier_dlkm.ko /vendor/lib/modules/1.1/q6_pdr_dlkm.ko /vendor/lib/modules/1.1/snd_event_dlkm.ko /vendor/lib/modules/1.1/service-notifier.ko /vendor/lib/modules/1.1/subsystem_restart.ko /vendor/lib/modules/1.1/service-locator.ko /vendor/lib/modules/1.1/qmi_helpers.ko
+/vendor/lib/modules/1.1/sps_drv.ko:
+/vendor/lib/modules/1.1/msm-geni-se.ko:
+/vendor/lib/modules/1.1/hh_dbl.ko:
+/vendor/lib/modules/1.1/exfat.ko:
+/vendor/lib/modules/1.1/mmi_charger.ko: /vendor/lib/modules/1.1/mmi_info.ko /vendor/lib/modules/1.1/smem.ko /vendor/lib/modules/1.1/mmi_annotate.ko
+/vendor/lib/modules/1.1/pmic_glink.ko: /vendor/lib/modules/1.1/service-notifier.ko /vendor/lib/modules/1.1/subsystem_restart.ko /vendor/lib/modules/1.1/service-locator.ko /vendor/lib/modules/1.1/qmi_helpers.ko
+/vendor/lib/modules/1.1/spmi-pmic-arb.ko:

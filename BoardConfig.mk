@@ -228,8 +228,61 @@ TARGET_COPY_OUT_PRODUCT := product
 TARGET_COPY_OUT_SYSTEM_EXT := system_ext
 TARGET_COPY_OUT_SYSTEM := system
 
-# Kernel module loading
-TW_LOAD_VENDOR_MODULES := $(shell echo \"$(shell ls $(DEVICE_PATH)/recovery/root/vendor/lib/modules/1.1)\")
+# Kernel module loading (order follows stock modules.load of 5.4-gki)
+TW_LOAD_VENDOR_MODULES := "qmi_helpers.ko \
+            spi-msm-geni.ko \
+            ucsi_glink.ko \
+            typec_ucsi.ko \
+            usb_f_qdss.ko \
+            apr_dlkm.ko \
+            msm_dma_iommu_mapping.ko \
+            xhci-hcd.ko \
+            msm_drm.ko \
+            pmic_glink.ko \
+            msm_kgsl.ko \
+            hh_dbl.ko \
+            qcom_llcc.ko \
+            service-notifier.ko \
+            hdcp_qseecom.ko \
+            q6_pdr_dlkm.ko \
+            dwc3-of-simple.ko \
+            usb_bam.ko \
+            hh_rm_drv.ko \
+            hh_msgq.ko \
+            ssusb-redriver-ps5169.ko \
+            dwc3-msm.ko \
+            dispcc-lahaina.ko \
+            dwc3-qcom.ko \
+            altmode-glink.ko \
+            subsystem_restart.ko \
+            qti_battery_charger_main.ko \
+            snd_event_dlkm.ko \
+            msm-geni-se.ko \
+            q6_notifier_dlkm.ko \
+            usb_f_ccid.ko \
+            adsp_loader_dlkm.ko \
+            qseecom-mod.ko \
+            msm_ion_heaps.ko \
+            leds-qpnp-vibrator-ldo.ko \
+            spmi-pmic-arb.ko \
+            sps_drv.ko \
+            phy-msm-ssusb-qmp.ko \
+            dwc3.ko \
+            service-locator.ko \
+            smem.ko \
+            utags.ko \
+            mmi_info.ko \
+            mmi_annotate.ko \
+            sensors_class.ko \
+            exfat.ko \
+            mmi_charger.ko \
+            qpnp_adaptive_charge.ko \
+            mmi_relay.ko \
+            leds_aw99703.ko \
+            touchscreen_mmi.ko \
+            goodix_brl_mmi.ko \
+            moto_f_usbnet.ko \
+            mmi_sys_temp.ko"
 
 # Include decryption support
 TW_INCLUDE_CRYPTO := true
