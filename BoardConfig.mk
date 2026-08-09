@@ -47,7 +47,6 @@ BOARD_PROVIDES_GPTUTILS := true
 
 # Kernel
 BOARD_KERNEL_CMDLINE := console=ttyMSM0,115200n8 \
-                        earlycon=msm_geni_serial,0x98c000 \
                         androidboot.hardware=qcom \
                         androidboot.console=ttyMSM0 \
                         androidboot.memcg=1 \
@@ -55,6 +54,13 @@ BOARD_KERNEL_CMDLINE := console=ttyMSM0,115200n8 \
                         video=vfb:640x400,bpp=32,memsize=3072000 \
                         msm_rtb.filter=0x237 \
                         service_locator.enable=1 \
+                        androidboot.usbcontroller=a600000.dwc3 \
+                        swiotlb=0 \
+                        loop.max_part=7 \
+                        cgroup.memory=nokmem,nosocket \
+                        pcie_ports=compat \
+                        iptable_raw.raw_before_defrag=1 \
+                        ip6table_raw.raw_before_defrag=1 \
                         androidboot.hab.csv=30 \
                         androidboot.hab.product=tundra \
                         androidboot.hab.cid=50 \
