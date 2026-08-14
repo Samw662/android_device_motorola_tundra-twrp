@@ -285,7 +285,13 @@ TW_LOAD_VENDOR_MODULES := "qmi_helpers.ko \
             mmi_sys_temp.ko"
 
 # Include decryption support
-TW_INCLUDE_CRYPTO := false
+# TW_INCLUDE_CRYPTO enables Decrypt_Data(), which mounts the metadata-encrypted
+# /data using vold's fscrypt_mount_metadata_encrypted().  This only works
+# because system/vold was backported to the legacy Keymaster HIDL 4.1 HAL (see
+# the vold backport notes), which is what the QCOM FBE decrypt chain starts in
+# recovery; the stock Android 14 vold would instead hang forever waiting for
+# Keystore2, which does not exist in recovery.
+TW_INCLUDE_CRYPTO := true
 TW_INCLUDE_CRYPTO_FBE := false
 
 # For building with minimal manifest
